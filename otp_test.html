@@ -1,0 +1,12 @@
+<h3>Send OTP</h3>
+<form action="otp_handler.php" method="POST">
+  <input type="email" name="email" placeholder="Enter your email" required>
+  <button type="submit">Send OTP</button>
+</form>
+
+<h3>Verify OTP</h3>
+<form action="verify_otp.php" method="POST">
+  <input type="email" name="email" placeholder="Enter your email" required>
+  <input type="text" name="otp" placeholder="Enter OTP" required>
+  <button type="submit">Verify</button>
+</form>
